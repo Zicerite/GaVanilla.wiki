@@ -15,6 +15,11 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 * Blaze Powder: 100%
 * Blaze Rod: 30%
 
+**Cave Spider:**
+
+* String: 100%
+* Spider Eye: 30%
+
 **Creeper:** (Vanilla Drops Active)
 
 * 2x Gunpowder: 100%
@@ -34,6 +39,11 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 
 * Bone: 100%
 * 2x Arrow: 100%
+
+**Spider:**
+
+* String: 100%
+* Spider Eye: 30%
 
 **Wither Skeleton:** (Vanilla Drops Active)
 
