@@ -2,6 +2,8 @@
 
 The server uses modified drops or the mobs, allowing all mobs to have a 100% chance to drop 1 or more items, while also possibly dropping other loot at a random chance.
 
+Looting and Fortune enchantments, when applicable, increase each drop chance by 10%
+
 Vanilla drops are disabled, unless specified otherwise.
 
 Page is a WIP, and if a mob isn't listed, it has no modified drops.
@@ -15,3 +17,9 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 
 * Enderpearl: 100%
 * Eye of Ender: 30%
+
+**Zombie Pigman:** (Vanilla Drops Active)
+
+* Gold Nugget: 100%
+* Gold Ingot: 10%
+* Gold Block: 1%
