@@ -29,7 +29,7 @@ If a mob isn't listed, it has no modified drops.
 
 **Cow:**
 
-* Raw Beef: 100%
+* x2 Raw Beef: 100%
 * Leather: 100%
 
 **Creeper:** (Vanilla Drops Active)
@@ -53,6 +53,7 @@ If a mob isn't listed, it has no modified drops.
 
 **Sheep:** (Vanilla Drops Active)
 
+* Raw Mutton: 100%
 * String: 100%
 
 **Skeleton:** (Vanilla Drops Active)
