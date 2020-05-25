@@ -2,7 +2,7 @@
 
 The server uses modified drops or the mobs, allowing all mobs to have a 100% chance to drop 1 or more items, while also possibly dropping other loot at a random chance.
 
-Looting and Fortune enchantments, when applicable, increase each drop chance by 10%
+Looting enchantments increase each drop chance by 10% per level.
 
 All drops with a base chance below 10% have a firework type effect added to it when dropped.
 
