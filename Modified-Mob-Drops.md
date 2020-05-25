@@ -50,6 +50,12 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 * x2 Bone: 100%
 * Coal: 100%
 
+**Zombie:** (Vanilla Drops Active)
+
+* Rotten Flesh: 100%
+* Iron Nugget: 50%
+* Iron Ingot: 5%
+
 **Zombie Pigman:** (Vanilla Drops Active)
 
 * 2x Gold Nugget: 100%
