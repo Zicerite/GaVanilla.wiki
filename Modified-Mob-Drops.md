@@ -47,6 +47,10 @@ If a mob isn't listed, it has no modified drops.
 * Gunpowder: 100%
 * Fire Charge: 30%
 
+**Horse:**
+
+* x3 Leather: 100%
+
 **Sheep:** (Vanilla Drops Active)
 
 * String: 100%
