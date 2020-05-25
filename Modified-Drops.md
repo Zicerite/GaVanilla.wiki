@@ -26,6 +26,16 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 * Gunpowder: 100%
 * Fire Charge: 30%
 
+**Skeleton:** (Vanilla Drops Active)
+
+* Bone: 100%
+* 2x Arrow: 100%
+
+**Wither Skeleton:** (Vanilla Drops Active)
+
+* x2 Bone: 100%
+* Charcoal: 100%
+
 **Zombie Pigman:** (Vanilla Drops Active)
 
 * 2x Gold Nugget: 100%
