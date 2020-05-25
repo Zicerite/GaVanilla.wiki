@@ -1,5 +1,7 @@
 # Modified Mob Drops
 
+**Page is a WIP, and development and changes can happen at any time!**
+
 The server uses modified drops or the mobs, allowing all mobs to have a 100% chance to drop 1 or more items, while also possibly dropping other loot at a random chance.
 
 Looting enchantments increase each drop chance by 10% per level.
@@ -8,7 +10,7 @@ All drops with a base chance below 10% have a firework type effect added to it w
 
 Vanilla drops are disabled, unless specified otherwise.
 
-Page is a WIP, and if a mob isn't listed, it has no modified drops.
+If a mob isn't listed, it has no modified drops.
 
 **Blaze:**
 
@@ -19,6 +21,16 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 
 * String: 100%
 * Spider Eye: 30%
+
+**Chicken:**
+
+* Raw Chicken: 100%
+* Feather: 100%
+
+**Cow:**
+
+* Raw Beef: 100%
+* Leather: 100%
 
 **Creeper:** (Vanilla Drops Active)
 
@@ -34,6 +46,10 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 * Ghast Tear: 100%
 * Gunpowder: 100%
 * Fire Charge: 30%
+
+**Sheep:** (Vanilla Drops Active)
+
+* String: 100%
 
 **Skeleton:** (Vanilla Drops Active)
 
