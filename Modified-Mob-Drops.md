@@ -1,4 +1,4 @@
-# Modified Drops
+# Modified Mob Drops
 
 The server uses modified drops or the mobs, allowing all mobs to have a 100% chance to drop 1 or more items, while also possibly dropping other loot at a random chance.
 
