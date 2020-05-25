@@ -4,7 +4,7 @@
 
 The server uses modified drops or the mobs, allowing all mobs to have a 100% chance to drop 1 or more items, while also possibly dropping other loot at a random chance.
 
-Looting enchantments increase each drop chance by 5% per level.
+Looting enchantments increase each drop chance by 5% (additive) per level.
 
 All drops with a base chance below 10% have a firework type effect added to it when dropped.
 
@@ -99,6 +99,7 @@ If a mob isn't listed, it has no modified drops.
 * Sugar: 15%
 * Stick: 15%
 * Cauldron: 5%
+* Brewing Stand: 5%
 
 **Wither Skeleton:** (Vanilla Drops Active)
 
