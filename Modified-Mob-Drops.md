@@ -15,6 +15,10 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 * Blaze Powder: 100%
 * Blaze Rod: 30%
 
+**Creeper:** (Vanilla Drops Active)
+
+* 2x Gunpowder: 100%
+
 **Enderman:**
 
 * Enderpearl: 100%
