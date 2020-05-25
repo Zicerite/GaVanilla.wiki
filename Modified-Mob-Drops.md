@@ -10,7 +10,7 @@ All drops with a base chance below 10% have a firework type effect added to it w
 
 Modified Drops will always happen, regardless of who or what killed it.
 
-Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla drops enabled, then normal vanilla drop rules apply to that mob on top of the additional new drop table, which add on to, and stack with, its vanilla drops.
+Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla drops enabled, then normal vanilla drop rules apply to that mob on top of the additional new drop table, which add on to, and stack with, its vanilla drops. If vanilla drops are disabled, then all vanilla drops are disabled and are entirely replaced with its new drop table.
 
 If a mob isn't listed, it has no modified drops.
 
