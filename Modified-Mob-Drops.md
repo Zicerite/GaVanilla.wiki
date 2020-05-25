@@ -49,6 +49,12 @@ If a mob isn't listed, it has no modified drops.
 * Enderpearl: 100%
 * Eye of Ender: 30%
 
+**Evoker:** (Vanilla Drops Active)
+
+* Emerald: 100%
+* Diamond: 5%
+* Diamond Block: 0.1%
+
 **Ghast:**
 
 * Ghast Tear: 100%
@@ -59,7 +65,20 @@ If a mob isn't listed, it has no modified drops.
 
 * 2x Rotten Flesh: 100%
 * Iron Nugget: 80%
+* Leather: 12%
 * Iron Ingot: 2%
+
+**Iron Golem:** (Vanilla Drops Active)
+
+* 4x Iron Nugget: 100%
+* 2x Iron Ingot: 100%
+* Iron Block: 100%
+
+**Pillager:** (Vanilla Drops Active)
+
+* Emerald: 100%
+* 2x Arrow: 100%
+* Diamond: 1%
 
 **Horse:**
 
@@ -91,6 +110,21 @@ If a mob isn't listed, it has no modified drops.
 * 2x Arrow of Strength (1:00) 5%
 * 2x Arrow of Slow Falling (0:30) 5%
 
+**Villager:** (Vanilla Drops Active)
+
+* Emerald: 100%
+* Leather: 20%
+* String: 20%
+* Iron Ingot: 10%
+* Gold Ingot: 10%
+* Emerald Block: 1%
+* Diamond: 0.1%
+
+**Vindicator:** (Vanilla Drops Active)
+
+* Emerald: 100%
+* Iron Ingot: 30%
+
 **Witch:**
 
 * Glass Bottle: 15%
@@ -112,10 +146,22 @@ If a mob isn't listed, it has no modified drops.
 
 * Rotten Flesh: 100%
 * Iron Nugget: 50%
+* Leather: 15%
+* String: 15%
 * Iron Ingot: 5%
 
 **Zombie Pigman:** (Vanilla Drops Active)
 
 * 2x Gold Nugget: 100%
+* Leather: 12%
 * Gold Ingot: 10%
 * Gold Block: 1%
+
+**Zombie Villager:** (Vanilla Drops Active)
+
+* Rotten Flesh: 100%
+* Emerald: 100%
+* Leather: 20%
+* String: 20%
+* Iron Ingot: 10%
+* Gold Ingot: 10%
