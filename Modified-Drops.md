@@ -20,6 +20,6 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 
 **Zombie Pigman:** (Vanilla Drops Active)
 
-* Gold Nugget: 100%
+* 2x Gold Nugget: 100%
 * Gold Ingot: 10%
 * Gold Block: 1%
