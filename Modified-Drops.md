@@ -4,6 +4,8 @@ The server uses modified drops or the mobs, allowing all mobs to have a 100% cha
 
 Looting and Fortune enchantments, when applicable, increase each drop chance by 10%
 
+All drops with a base chance below 10% have a firework type effect added to it when dropped.
+
 Vanilla drops are disabled, unless specified otherwise.
 
 Page is a WIP, and if a mob isn't listed, it has no modified drops.
