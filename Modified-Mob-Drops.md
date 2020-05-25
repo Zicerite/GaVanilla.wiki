@@ -8,6 +8,8 @@ Looting enchantments increase each drop chance by 5% (additive) per level.
 
 All drops with a base chance below 10% have a firework type effect added to it when dropped.
 
+Modified Drops will always happen, regardless of who or what killed it.
+
 Vanilla drops are disabled, unless specified otherwise.
 
 If a mob isn't listed, it has no modified drops.
