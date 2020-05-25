@@ -4,7 +4,7 @@
 
 The server uses modified drops or the mobs, allowing all mobs to have a 100% chance to drop 1 or more items, while also possibly dropping other loot at a random chance.
 
-Looting enchantments increase each drop chance by 10% per level.
+Looting enchantments increase each drop chance by 5% per level.
 
 All drops with a base chance below 10% have a firework type effect added to it when dropped.
 
@@ -36,6 +36,12 @@ If a mob isn't listed, it has no modified drops.
 
 * 2x Gunpowder: 100%
 
+**Drowned:** (Vanilla Drops Active)
+
+* Rotten Flesh: 100%
+* Gold Nugget: 30%
+* Gold Ingot: 5%
+
 **Enderman:**
 
 * Enderpearl: 100%
@@ -46,6 +52,12 @@ If a mob isn't listed, it has no modified drops.
 * Ghast Tear: 100%
 * Gunpowder: 100%
 * Fire Charge: 30%
+
+**Husk:** (Vanilla Drops Active)
+
+* 2x Rotten Flesh: 100%
+* Iron Nugget: 80%
+* Iron Ingot: 2%
 
 **Horse:**
 
@@ -66,6 +78,16 @@ If a mob isn't listed, it has no modified drops.
 
 * String: 100%
 * Spider Eye: 30%
+
+**Stray:** (Vanilla Drops Active)
+
+* Bone: 100%
+* 2x Arrow: 100%
+* 2x Arrow of Luck (0:37) 30%
+* 2x Arrow of Swiftness (1:00) 5%
+* 2x Arrow of Water Breathing (1:00) 5%
+* 2x Arrow of Strength (1:00) 5%
+* 2x Arrow of Slow Falling (0:30) 5%
 
 **Witch:**
 
