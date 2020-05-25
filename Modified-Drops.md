@@ -20,6 +20,12 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 * Enderpearl: 100%
 * Eye of Ender: 30%
 
+**Ghast:**
+
+* Ghast Tear: 100%
+* Gunpowder: 100%
+* Fire Charge: 30%
+
 **Zombie Pigman:** (Vanilla Drops Active)
 
 * 2x Gold Nugget: 100%
