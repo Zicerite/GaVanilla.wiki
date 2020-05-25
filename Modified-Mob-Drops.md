@@ -60,11 +60,23 @@ If a mob isn't listed, it has no modified drops.
 
 * Bone: 100%
 * 2x Arrow: 100%
+* Bone Block: 2%
 
 **Spider:**
 
 * String: 100%
 * Spider Eye: 30%
+
+**Witch:**
+
+* Glass Bottle: 15%
+* Glowstone Dust: 15%
+* Gunpowder: 15%
+* Redstone Dust: 15%
+* Spider Eye: 15%
+* Sugar: 15%
+* Stick: 15%
+* Cauldron: 5%
 
 **Wither Skeleton:** (Vanilla Drops Active)
 
