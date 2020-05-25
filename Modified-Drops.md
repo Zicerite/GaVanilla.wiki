@@ -34,7 +34,7 @@ Page is a WIP, and if a mob isn't listed, it has no modified drops.
 **Wither Skeleton:** (Vanilla Drops Active)
 
 * x2 Bone: 100%
-* Charcoal: 100%
+* Coal: 100%
 
 **Zombie Pigman:** (Vanilla Drops Active)
 
