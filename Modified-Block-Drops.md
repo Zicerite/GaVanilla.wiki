@@ -14,39 +14,41 @@ If a drop is listed more than once, they are separate drop rolls.
 
 Vanilla drops are disabled, unless specified otherwise. If a block has Vanilla drops enabled, then normal vanilla drop rules apply to that block on top of the additional new drop table, which add on to, and stack with, its vanilla drops. If vanilla drops are disabled, then all vanilla drops are disabled and are entirely replaced with its new drop table.
 
+If a block has a "Natural Only" tag on it, then it will only drop its drops if it was naturally generated.
+
 **If a block isn't listed, it has no modified drops.**
 
-**Coal Ore:**
+**Coal Ore:** (Natural only)
 
 * Coal: 100%
 * Coal: 30%
 * Coal: 10%
 
-**Diamond Ore:**
+**Diamond Ore:** (Natural only)
 
 * Diamond: 100%
 * Diamond: 30%
 * Diamond: 10%
 
-**Emerald Ore:**
+**Emerald Ore:** (Natural only)
 
 * Emerald: 100%
 * Emerald: 30%
 * Emerald: 10%
 
-**Gold Ore:** (Vanilla Drops Active)
+**Gold Ore:** (Vanilla Drops Active) (Natural only)
 
 * Gold Nugget: 100%
 * Gold Nugget: 30%
 * Gold Nugget: 10%
 
-**Iron Ore:** (Vanilla Drops Active)
+**Iron Ore:** (Vanilla Drops Active) (Natural only)
 
 * Iron Nugget: 100%
 * Iron Nugget: 30%
 * Iron Nugget: 10%
 
-**Lapis Lazuli Ore:**
+**Lapis Lazuli Ore:** (Natural only)
 
 * 4x Lapis Lazuli: 100%
 * Lapis Lazuli: 75%
@@ -54,17 +56,21 @@ Vanilla drops are disabled, unless specified otherwise. If a block has Vanilla d
 * Lapis Lazuli: 25%
 * Lapis Lazuli: 10%
 
-**Nether Quartz Ore:**
+**Nether Quartz Ore:** (Natural only)
 
 * Nether Quartz: 100%
 * Nether Quartz: 30%
 * Nether Quartz: 10%
 
 
-**Redstone Ore:**
+**Redstone Ore:** (Natural only)
 
 * 4x Redstone Dust: 100%
 * Redstone Dust: 75%
 * Redstone Dust: 50%
 * Redstone Dust: 25%
 * Redstone Dust: 10%
+
+**Iron Ore:** (Vanilla Drops Active) (Natural only)
+
+* Iron Nugget: 100%
