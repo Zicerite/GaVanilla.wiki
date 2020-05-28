@@ -71,6 +71,7 @@ If a block has a "Natural Only" tag on it, then it will only drop its drops if i
 * Redstone Dust: 25%
 * Redstone Dust: 10%
 
-**Iron Ore:** (Vanilla Drops Active) (Natural only)
+**Stone:** (Vanilla Drops Active) (Natural only)
 
-* Iron Nugget: 100%
+* Iron Nugget: 10%
+* Gold Nugget: 10%
