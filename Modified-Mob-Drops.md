@@ -257,16 +257,25 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Iron Ingot: 30%
 * Gold Ingot: 30%
 * Oak Sapling: 30%
-* Oak Sapling: 30%
-* Oak Sapling: 30%
-* Oak Sapling: 30%
-* Oak Sapling: 30%
+* Spruce Sapling: 30%
+* Birch Sapling: 30%
+* Jungle Sapling: 30%
+* Acacia Sapling: 30%
+* Dark Oak Sapling: 30%
 * Emerald: 10%
 * Iron Ingot: 10%
 * Gold Ingot: 10%
+* Emerald Block: 5%
+* Iron Block: 5%
+* Gold Block: 5%
+* Brewing Stand: 5%
+* Cauldron: 5%
+* Beacon: 5%
+* Enchanting Table: 5%
 
-**Witch:**
+**Witch:** (Vanilla Drops Active)
 
+* Book: 100%
 * Glass Bottle: 15%
 * Glowstone Dust: 15%
 * Gunpowder: 15%
@@ -274,6 +283,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Spider Eye: 15%
 * Sugar: 15%
 * Stick: 15%
+* Blaze Powder: 15%
 * Cauldron: 5%
 * Brewing Stand: 5%
 
@@ -281,19 +291,33 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 
 * x2 Bone: 100%
 * Coal: 100%
+* x2 Bone: 30%
+* Coal: 30%
+* Flint: 30%
+* x2 Bone: 10%
+* Coal: 10%
+* Iron Ingot: 5%
+* Obsidian: 5%
+* Wither Skeleton Skull: 1%
 
 **Zombie:** (Vanilla Drops Active)
 
 * Rotten Flesh: 100%
-* Iron Nugget: 50%
+* Iron Nugget: 100%
+* Rotten Flesh: 30%
+* Iron Nugget: 30%
 * Leather: 15%
 * String: 15%
+* Rotten Flesh: 10%
+* Iron Nugget: 10%
 * Iron Ingot: 5%
 
 **Zombie Pigman:** (Vanilla Drops Active)
 
 * 2x Gold Nugget: 100%
+* 2x Gold Nugget: 30%
 * Leather: 12%
+* 2x Gold Nugget: 10%
 * Gold Ingot: 10%
 * Gold Block: 1%
 
@@ -301,7 +325,11 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 
 * Rotten Flesh: 100%
 * Emerald: 100%
+* Rotten Flesh: 30%
+* Emerald: 30%
 * Leather: 20%
 * String: 20%
+* Rotten Flesh: 10%
+* Emerald: 10%
 * Iron Ingot: 10%
 * Gold Ingot: 10%
