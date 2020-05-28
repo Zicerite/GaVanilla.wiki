@@ -42,6 +42,12 @@ If a block has a "Natural Only" tag on it, then it will only drop its drops if i
 * Gold Nugget: 30%
 * Gold Nugget: 10%
 
+**Grass (plant):** (Vanilla Drops Active) (Natural only)
+
+* Pumpkin Seeds: 0.1%
+* Melon Seeds: 0.1%
+* Beetroot Seeds: 0.1%
+
 **Iron Ore:** (Vanilla Drops Active) (Natural only)
 
 * Iron Nugget: 100%
