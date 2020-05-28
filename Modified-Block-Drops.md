@@ -16,6 +16,55 @@ Vanilla drops are disabled, unless specified otherwise. If a block has Vanilla d
 
 **If a block isn't listed, it has no modified drops.**
 
-**Placeholder:**
+**Coal Ore:**
+
+* Coal: 100%
+* Coal: 30%
+* Coal: 10%
+
+**Diamond Ore:**
 
 * Diamond: 100%
+* Diamond: 30%
+* Diamond: 10%
+
+**Emerald Ore:**
+
+* Emerald: 100%
+* Emerald: 30%
+* Emerald: 10%
+
+**Gold Ore:** (Vanilla Drops Active)
+
+* Gold Nugget: 100%
+* Gold Nugget: 30%
+* Gold Nugget: 10%
+
+**Iron Ore:** (Vanilla Drops Active)
+
+* Iron Nugget: 100%
+* Iron Nugget: 30%
+* Iron Nugget: 10%
+
+**Lapis Lazuli Ore:**
+
+* 4x Lapis Lazuli: 100%
+* Lapis Lazuli: 75%
+* Lapis Lazuli: 50%
+* Lapis Lazuli: 25%
+* Lapis Lazuli: 5%
+
+**Nether Quartz Ore:**
+
+* Nether Quartz: 100%
+* Nether Quartz: 30%
+* Nether Quartz: 10%
+
+
+**Redstone Ore:**
+
+* 4x Redstone Dust: 100%
+* Redstone Dust: 75%
+* Redstone Dust: 50%
+* Redstone Dust: 25%
+* Redstone Dust: 5%
