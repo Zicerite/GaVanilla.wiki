@@ -52,7 +52,7 @@ Vanilla drops are disabled, unless specified otherwise. If a block has Vanilla d
 * Lapis Lazuli: 75%
 * Lapis Lazuli: 50%
 * Lapis Lazuli: 25%
-* Lapis Lazuli: 5%
+* Lapis Lazuli: 10%
 
 **Nether Quartz Ore:**
 
@@ -67,4 +67,4 @@ Vanilla drops are disabled, unless specified otherwise. If a block has Vanilla d
 * Redstone Dust: 75%
 * Redstone Dust: 50%
 * Redstone Dust: 25%
-* Redstone Dust: 5%
+* Redstone Dust: 10%
