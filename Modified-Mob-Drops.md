@@ -243,6 +243,28 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Emerald: 10%
 * Iron Block: 1%
 
+**Wandering Trader:** (Vanilla Drops Active)
+
+* 8x Leather: 100%
+* 8x Bottle o' Enchanting: 100%
+* Emerald: 100%
+* Iron Ingot: 100%
+* Gold Ingot: 100%
+* Diamond: 100%
+* Water Bucket: 50%
+* Lava Bucket: 50%
+* Emerald: 30%
+* Iron Ingot: 30%
+* Gold Ingot: 30%
+* Oak Sapling: 30%
+* Oak Sapling: 30%
+* Oak Sapling: 30%
+* Oak Sapling: 30%
+* Oak Sapling: 30%
+* Emerald: 10%
+* Iron Ingot: 10%
+* Gold Ingot: 10%
+
 **Witch:**
 
 * Glass Bottle: 15%
