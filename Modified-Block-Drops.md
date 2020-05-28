@@ -44,9 +44,16 @@ If a block has a "Natural Only" tag on it, then it will only drop its drops if i
 
 **Grass (plant):** (Vanilla Drops Active) (Natural only)
 
+* Stick: 100%
 * Pumpkin Seeds: 0.1%
 * Melon Seeds: 0.1%
 * Beetroot Seeds: 0.1%
+* Oak Sapling: 0.1%
+* Spruce Sapling: 0.1%
+* Birch Sapling: 0.1%
+* Jungle Sapling: 0.1%
+* Acacia Sapling: 0.1%
+* Dark Oak Sapling: 0.1%
 
 **Iron Ore:** (Vanilla Drops Active) (Natural only)
 
