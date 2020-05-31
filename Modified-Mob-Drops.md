@@ -203,11 +203,12 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 
 **Spider:**
 
-* String: 100%
+* x2 String: 100%
 * Spider Eye: 30%
 * String: 30%
 * String: 10%
 * Fermented Spider Eye: 5%
+* Cobweb: 5%
 
 **Stray:** (Vanilla Drops Active)
 
