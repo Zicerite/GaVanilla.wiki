@@ -72,9 +72,9 @@ If a block has a "Natural Only" tag on it, then it will only drop its drops if i
 **Nether Quartz Ore:** (Natural only)
 
 * Nether Quartz: 100%
+* 2x Gold Nugget: 100%
 * Nether Quartz: 30%
 * Nether Quartz: 10%
-
 
 **Redstone Ore:** (Natural only)
 
@@ -88,3 +88,4 @@ If a block has a "Natural Only" tag on it, then it will only drop its drops if i
 
 * Iron Nugget: 10%
 * Gold Nugget: 10%
+* Flint: 10%
