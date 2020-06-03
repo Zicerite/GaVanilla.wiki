@@ -136,7 +136,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 
 **Pig:**
 
-* Raw Porkchop: 100%
+* 2x Raw Porkchop: 100%
 * Leather: 100%
 * Raw Porkchop: 30%
 * Leather: 30%
@@ -163,10 +163,12 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 **Horse:**
 
 * x3 Leather: 100%
+* x2 Leather: 30%
+* x2 Leather: 10%
 
 **Sheep:** (Vanilla Drops Active)
 
-* Raw Mutton: 100%
+* 2x Raw Mutton: 100%
 * String: 100%
 * Leather: 100%
 * Raw Mutton: 30%
@@ -234,9 +236,9 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 
 **Villager:** (Vanilla Drops Active)
 
-* Emerald: 100%
+* 2x Emerald: 100%
 * Emerald: 30%
-* Leather: 20%
+* Leather: 30%
 * String: 20%
 * Emerald: 10%
 * Iron Ingot: 10%
@@ -247,10 +249,10 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 **Vindicator:** (Vanilla Drops Active)
 
 * Emerald: 100%
-* 3x Iron Nugget: 100%
+* 6x Iron Nugget: 100%
 * Emerald: 30%
-* Iron Ingot: 20%
-* Emerald: 10%
+* Iron Ingot: 30%
+* Emerald: 30%
 * Iron Block: 1%
 
 **Wandering Trader:** (Vanilla Drops Active)
