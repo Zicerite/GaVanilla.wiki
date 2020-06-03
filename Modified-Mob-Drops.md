@@ -284,6 +284,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Cauldron: 5%
 * Beacon: 5%
 * Enchanting Table: 5%
+* End Crystal: 1%
 
 **Witch:** (Vanilla Drops Active)
 
