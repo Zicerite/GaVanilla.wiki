@@ -4,7 +4,7 @@
 
 The server uses modified block drops, allowing some blocks to grant additional drops.
 
-Fortune enchantments increase each drop chance by 5% (additive) per level.
+Fortune enchantments increase each drop chance by 1.1x per level.
 
 All drops with a base chance below 10% have a firework type effect added to it when dropped.
 
