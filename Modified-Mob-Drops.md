@@ -108,6 +108,12 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Gunpowder: 10%
 * Coal: 10%
 
+**Horse:**
+
+* x3 Leather: 100%
+* x2 Leather: 30%
+* x2 Leather: 10%
+
 **Husk:** (Vanilla Drops Active)
 
 * 2x Rotten Flesh: 100%
@@ -159,12 +165,6 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * 3x Leather: 30%
 * 3x Leather: 10%
 * Diamond: 2%
-
-**Horse:**
-
-* x3 Leather: 100%
-* x2 Leather: 30%
-* x2 Leather: 10%
 
 **Sheep:** (Vanilla Drops Active)
 
