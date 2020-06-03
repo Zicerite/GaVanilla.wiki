@@ -69,6 +69,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Rotten Flesh: 10%
 * Gold Nugget: 10%
 * Gold Ingot: 5%
+* Golden Apple: 1%
 
 **Enderman:**
 
