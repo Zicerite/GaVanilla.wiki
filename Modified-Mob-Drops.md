@@ -53,7 +53,9 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 
 * 2x Gunpowder: 100%
 * Gunpowder: 30%
+* Flint: 30%
 * Gunpowder: 10%
+* Flint: 10%
 * TNT: 5%
 * Creeper Head: 1%
 
