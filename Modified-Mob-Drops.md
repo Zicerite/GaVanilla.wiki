@@ -36,6 +36,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Raw Chicken: 100%
 * Feather: 100%
 * Feather: 30%
+* Egg: 30%
 * Feather: 10%
 * 8x Feather: 5%
 
