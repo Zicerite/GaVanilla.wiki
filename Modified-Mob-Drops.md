@@ -252,7 +252,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * 6x Iron Nugget: 100%
 * Emerald: 30%
 * Iron Ingot: 30%
-* Emerald: 30%
+* Emerald: 10%
 * Iron Block: 1%
 
 **Wandering Trader:** (Vanilla Drops Active)
