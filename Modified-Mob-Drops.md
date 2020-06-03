@@ -93,6 +93,8 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Diamond: 5%
 * Enchantment Table: 0.1%
 * Diamond Block: 0.1%
+* Enchanted Book: 0.01%
+* * Unbreaking 3, Mending, Sharpness 5, Efficiency 5, Protection 5
 
 **Ghast:**
 
