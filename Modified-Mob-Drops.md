@@ -309,6 +309,7 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Flint: 30%
 * x2 Bone: 10%
 * Coal: 10%
+* Wither Rose: 8%
 * Iron Ingot: 5%
 * Obsidian: 5%
 * Wither Skeleton Skull: 1%
