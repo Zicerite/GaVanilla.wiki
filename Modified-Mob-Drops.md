@@ -77,6 +77,9 @@ Vanilla drops are disabled, unless specified otherwise. If a mob has Vanilla dro
 * Enderpearl: 30%
 * Eye of Ender: 30%
 * Enderpearl: 10%
+* Chrous Fruit: 1%
+* End Stone: 1%
+* Obsidian: 1%
 * Ender Chest: 0.1%
 
 **Evoker:** (Vanilla Drops Active)
